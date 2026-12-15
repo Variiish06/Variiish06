@@ -6,7 +6,7 @@
 
 🌐 **Website:** [variiish06.github.io](https://variiish06.github.io)
 
-<a href="https://variiish06.github.io"><img src="https://img.shields.io/badge/Website-variiish06.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"></a>
+<a href="https://variiish06.github.io"><img src="https://img.shields.io/badge/Website-variiish06.github.io-222222?style=for-the-badge&logo=github&logoColor=white" alt="Website"></a>
 <a href="https://www.linkedin.com/in/venkata-saivijay-kuncham-26b744381"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:varish4343@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
